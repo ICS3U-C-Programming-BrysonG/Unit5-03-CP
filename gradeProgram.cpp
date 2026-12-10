@@ -60,10 +60,10 @@ int main() {
         || level == "1-"
     ) {
         mark = CalcMark(level);
+        // Display the users percentage
+        std::cout << "Your mark for your level grade "
+        << level << " is " << mark << "%" << std::endl;
     } else {
-        std::cout << "Please enter a valid level grade";
+        std::cout << "Please enter a valid level grade" << std::endl;
     }
-// Display the users percentage
-    std::cout << "Your mark for your level grade "
-    << level << " is " << mark << "%" << std::endl;
 }
